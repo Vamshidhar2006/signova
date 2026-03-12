@@ -1,0 +1,892 @@
+{
+  "are you free today": [
+    "dataset/keypoints\\are you free today\\are you free today (2).npy",
+    "dataset/keypoints\\are you free today\\are you free today.npy",
+    "dataset/keypoints\\are you free today\\free (2).npy",
+    "dataset/keypoints\\are you free today\\free (3).npy",
+    "dataset/keypoints\\are you free today\\free (4).npy",
+    "dataset/keypoints\\are you free today\\free (5).npy",
+    "dataset/keypoints\\are you free today\\free.npy"
+  ],
+  "are you hiding something": [
+    "dataset/keypoints\\are you hiding something\\are you hiding something (2).npy",
+    "dataset/keypoints\\are you hiding something\\are you hiding something.npy",
+    "dataset/keypoints\\are you hiding something\\MVI_6209.npy",
+    "dataset/keypoints\\are you hiding something\\MVI_6507.npy",
+    "dataset/keypoints\\are you hiding something\\MVI_6685.npy",
+    "dataset/keypoints\\are you hiding something\\MVI_6817.npy",
+    "dataset/keypoints\\are you hiding something\\MVI_6958.npy"
+  ],
+  "bring water for me": [
+    "dataset/keypoints\\bring water for me\\bring water for me (1).npy",
+    "dataset/keypoints\\bring water for me\\bring water for me (3).npy",
+    "dataset/keypoints\\bring water for me\\bring water for me (4).npy",
+    "dataset/keypoints\\bring water for me\\bring water for me (5).npy",
+    "dataset/keypoints\\bring water for me\\bring water for me (6).npy",
+    "dataset/keypoints\\bring water for me\\bring water for me (7).npy",
+    "dataset/keypoints\\bring water for me\\bring water for me (8).npy"
+  ],
+  "can i help you": [
+    "dataset/keypoints\\can i help you\\can i help you (2).npy",
+    "dataset/keypoints\\can i help you\\can i help you.npy",
+    "dataset/keypoints\\can i help you\\cannot help.npy",
+    "dataset/keypoints\\can i help you\\help (2).npy",
+    "dataset/keypoints\\can i help you\\help (3).npy",
+    "dataset/keypoints\\can i help you\\help (4).npy",
+    "dataset/keypoints\\can i help you\\help (5).npy",
+    "dataset/keypoints\\can i help you\\help.npy"
+  ],
+  "can you repeat that please": [
+    "dataset/keypoints\\can you repeat that please\\can you repeat that please (1).npy",
+    "dataset/keypoints\\can you repeat that please\\can you repeat that please (3).npy",
+    "dataset/keypoints\\can you repeat that please\\can you repeat that please (4).npy",
+    "dataset/keypoints\\can you repeat that please\\can you repeat that please (5).npy",
+    "dataset/keypoints\\can you repeat that please\\can you repeat that please (6).npy",
+    "dataset/keypoints\\can you repeat that please\\can you repeat that please (7).npy",
+    "dataset/keypoints\\can you repeat that please\\can you repeat that please (8).npy"
+  ],
+  "comb your hair": [
+    "dataset/keypoints\\comb your hair\\comb (2).npy",
+    "dataset/keypoints\\comb your hair\\comb (3).npy",
+    "dataset/keypoints\\comb your hair\\comb (4).npy",
+    "dataset/keypoints\\comb your hair\\comb (5).npy",
+    "dataset/keypoints\\comb your hair\\comb your hair (2).npy",
+    "dataset/keypoints\\comb your hair\\comb your hair.npy",
+    "dataset/keypoints\\comb your hair\\comb.npy"
+  ],
+  "congratulations": [
+    "dataset/keypoints\\congratulations\\congratulations (2).npy",
+    "dataset/keypoints\\congratulations\\congratulations (3).npy",
+    "dataset/keypoints\\congratulations\\congratulations (4).npy",
+    "dataset/keypoints\\congratulations\\congratulations (5).npy",
+    "dataset/keypoints\\congratulations\\congratulations (6).npy",
+    "dataset/keypoints\\congratulations\\congratulations (7).npy",
+    "dataset/keypoints\\congratulations\\congratulations.npy"
+  ],
+  "could you please talk slower": [
+    "dataset/keypoints\\could you please talk slower\\could you please talk slower (1).npy",
+    "dataset/keypoints\\could you please talk slower\\could you please talk slower (2).npy",
+    "dataset/keypoints\\could you please talk slower\\could you please talk slower (3).npy",
+    "dataset/keypoints\\could you please talk slower\\could you please talk slower (4).npy",
+    "dataset/keypoints\\could you please talk slower\\could you please talk slower (5).npy",
+    "dataset/keypoints\\could you please talk slower\\could you please talk slower (6).npy",
+    "dataset/keypoints\\could you please talk slower\\could you please talk slower (7).npy"
+  ],
+  "do me a favour": [
+    "dataset/keypoints\\do me a favour\\do me a favour (2).npy",
+    "dataset/keypoints\\do me a favour\\do me a favour.npy",
+    "dataset/keypoints\\do me a favour\\favour (2).npy",
+    "dataset/keypoints\\do me a favour\\favour (3).npy",
+    "dataset/keypoints\\do me a favour\\favour (4).npy",
+    "dataset/keypoints\\do me a favour\\favour (5).npy",
+    "dataset/keypoints\\do me a favour\\favour.npy"
+  ],
+  "do not abuse him": [
+    "dataset/keypoints\\do not abuse him\\abuse (2).npy",
+    "dataset/keypoints\\do not abuse him\\abuse (3).npy",
+    "dataset/keypoints\\do not abuse him\\abuse (4).npy",
+    "dataset/keypoints\\do not abuse him\\abuse.npy",
+    "dataset/keypoints\\do not abuse him\\do not abuse him (2).npy",
+    "dataset/keypoints\\do not abuse him\\do not abuse him.npy"
+  ],
+  "do not be stubborn": [
+    "dataset/keypoints\\do not be stubborn\\do not be stubborn (2).npy",
+    "dataset/keypoints\\do not be stubborn\\do not be stubborn.npy",
+    "dataset/keypoints\\do not be stubborn\\stubborn (2).npy",
+    "dataset/keypoints\\do not be stubborn\\stubborn (3).npy",
+    "dataset/keypoints\\do not be stubborn\\stubborn (4).npy",
+    "dataset/keypoints\\do not be stubborn\\stubborn.npy"
+  ],
+  "do not hurt me": [
+    "dataset/keypoints\\do not hurt me\\do not hurt me (2).npy",
+    "dataset/keypoints\\do not hurt me\\do not hurt me.npy",
+    "dataset/keypoints\\do not hurt me\\hurt me (2).npy",
+    "dataset/keypoints\\do not hurt me\\hurt me (3).npy",
+    "dataset/keypoints\\do not hurt me\\hurt me (4).npy",
+    "dataset/keypoints\\do not hurt me\\hurt me.npy",
+    "dataset/keypoints\\do not hurt me\\hurt.npy",
+    "dataset/keypoints\\do not hurt me\\hurt_me_2.npy"
+  ],
+  "do not make me angry": [
+    "dataset/keypoints\\do not make me angry\\do not make me angry (2).npy",
+    "dataset/keypoints\\do not make me angry\\do not make me angry.npy",
+    "dataset/keypoints\\do not make me angry\\me angry (2).npy",
+    "dataset/keypoints\\do not make me angry\\me angry (3).npy",
+    "dataset/keypoints\\do not make me angry\\me angry (4).npy",
+    "dataset/keypoints\\do not make me angry\\me angry (5).npy",
+    "dataset/keypoints\\do not make me angry\\me angry.npy"
+  ],
+  "do not take it to the heart": [
+    "dataset/keypoints\\do not take it to the heart\\do not take it to the heart (2).npy",
+    "dataset/keypoints\\do not take it to the heart\\do not take it to the heart.npy",
+    "dataset/keypoints\\do not take it to the heart\\heart (2).npy",
+    "dataset/keypoints\\do not take it to the heart\\heart (3).npy",
+    "dataset/keypoints\\do not take it to the heart\\heart (4).npy",
+    "dataset/keypoints\\do not take it to the heart\\heart (5).npy",
+    "dataset/keypoints\\do not take it to the heart\\heart.npy"
+  ],
+  "do not worry": [
+    "dataset/keypoints\\do not worry\\do not worry (2).npy",
+    "dataset/keypoints\\do not worry\\do not worry.npy",
+    "dataset/keypoints\\do not worry\\MVI_6633.npy",
+    "dataset/keypoints\\do not worry\\worry (2).npy",
+    "dataset/keypoints\\do not worry\\worry (3).npy",
+    "dataset/keypoints\\do not worry\\worry (4).npy",
+    "dataset/keypoints\\do not worry\\worry.npy"
+  ],
+  "do you need something": [
+    "dataset/keypoints\\do you need something\\do you need something (2).npy",
+    "dataset/keypoints\\do you need something\\do you need something.npy",
+    "dataset/keypoints\\do you need something\\need something (2).npy",
+    "dataset/keypoints\\do you need something\\need something.npy",
+    "dataset/keypoints\\do you need something\\something (2).npy",
+    "dataset/keypoints\\do you need something\\something (3).npy",
+    "dataset/keypoints\\do you need something\\something.npy"
+  ],
+  "go and sleep": [
+    "dataset/keypoints\\go and sleep\\go and sleep (2).npy",
+    "dataset/keypoints\\go and sleep\\go and sleep.npy",
+    "dataset/keypoints\\go and sleep\\sleep (2).npy",
+    "dataset/keypoints\\go and sleep\\sleep (3).npy",
+    "dataset/keypoints\\go and sleep\\sleep (4).npy",
+    "dataset/keypoints\\go and sleep\\sleep (5).npy",
+    "dataset/keypoints\\go and sleep\\sleep (6).npy",
+    "dataset/keypoints\\go and sleep\\sleep.npy"
+  ],
+  "had your food": [
+    "dataset/keypoints\\had your food\\food (2).npy",
+    "dataset/keypoints\\had your food\\food (3).npy",
+    "dataset/keypoints\\had your food\\food (4).npy",
+    "dataset/keypoints\\had your food\\food (5).npy",
+    "dataset/keypoints\\had your food\\food.npy",
+    "dataset/keypoints\\had your food\\had your food (2).npy",
+    "dataset/keypoints\\had your food\\had your food.npy"
+  ],
+  "he came by train": [
+    "dataset/keypoints\\he came by train\\he came by train (2).npy",
+    "dataset/keypoints\\he came by train\\he came by train.npy",
+    "dataset/keypoints\\he came by train\\train (2).npy",
+    "dataset/keypoints\\he came by train\\train (3).npy",
+    "dataset/keypoints\\he came by train\\train (4).npy",
+    "dataset/keypoints\\he came by train\\train (5).npy",
+    "dataset/keypoints\\he came by train\\train.npy"
+  ],
+  "He is going into the room": [
+    "dataset/keypoints\\He is going into the room\\he is going into the room (2).npy",
+    "dataset/keypoints\\He is going into the room\\he is going into the room.npy",
+    "dataset/keypoints\\He is going into the room\\MVI_6503.npy",
+    "dataset/keypoints\\He is going into the room\\room (2).npy",
+    "dataset/keypoints\\He is going into the room\\room (3).npy",
+    "dataset/keypoints\\He is going into the room\\room (4).npy",
+    "dataset/keypoints\\He is going into the room\\room.npy"
+  ],
+  "he is on the way": [
+    "dataset/keypoints\\he is on the way\\he is on the way (2).npy",
+    "dataset/keypoints\\he is on the way\\he is on the way.npy",
+    "dataset/keypoints\\he is on the way\\way (2).npy",
+    "dataset/keypoints\\he is on the way\\way (3).npy",
+    "dataset/keypoints\\he is on the way\\way (4).npy",
+    "dataset/keypoints\\he is on the way\\way.npy"
+  ],
+  "he she is my friend": [
+    "dataset/keypoints\\he she is my friend\\friend (2).npy",
+    "dataset/keypoints\\he she is my friend\\friend (3).npy",
+    "dataset/keypoints\\he she is my friend\\friend (4).npy",
+    "dataset/keypoints\\he she is my friend\\friend.npy",
+    "dataset/keypoints\\he she is my friend\\heshe is my friend.npy",
+    "dataset/keypoints\\he she is my friend\\MVI_6500.npy",
+    "dataset/keypoints\\he she is my friend\\she is my friend.npy"
+  ],
+  "he would be coming today": [
+    "dataset/keypoints\\he would be coming today\\he would be coming today (2).npy",
+    "dataset/keypoints\\he would be coming today\\he would be coming today.npy",
+    "dataset/keypoints\\he would be coming today\\today (2).npy",
+    "dataset/keypoints\\he would be coming today\\today (3).npy",
+    "dataset/keypoints\\he would be coming today\\today (4).npy",
+    "dataset/keypoints\\he would be coming today\\today (5).npy",
+    "dataset/keypoints\\he would be coming today\\today.npy"
+  ],
+  "help me": [
+    "dataset/keypoints\\help me\\help me (1).npy",
+    "dataset/keypoints\\help me\\help me (3).npy",
+    "dataset/keypoints\\help me\\help me (4).npy",
+    "dataset/keypoints\\help me\\help me (5).npy",
+    "dataset/keypoints\\help me\\help me (6).npy",
+    "dataset/keypoints\\help me\\help me (7).npy",
+    "dataset/keypoints\\help me\\help me (8).npy"
+  ],
+  "hi how are you": [
+    "dataset/keypoints\\hi how are you\\hi how are you (1).npy",
+    "dataset/keypoints\\hi how are you\\hi how are you (2).npy",
+    "dataset/keypoints\\hi how are you\\hi how are you (3).npy",
+    "dataset/keypoints\\hi how are you\\hi how are you (4).npy",
+    "dataset/keypoints\\hi how are you\\hi how are you (5).npy",
+    "dataset/keypoints\\hi how are you\\hi how are you (6).npy",
+    "dataset/keypoints\\hi how are you\\hi how are you (7).npy"
+  ],
+  "how are things": [
+    "dataset/keypoints\\how are things\\how are things (2).npy",
+    "dataset/keypoints\\how are things\\how are things.npy",
+    "dataset/keypoints\\how are things\\things (2).npy",
+    "dataset/keypoints\\how are things\\things (3).npy",
+    "dataset/keypoints\\how are things\\things (4).npy",
+    "dataset/keypoints\\how are things\\things.npy"
+  ],
+  "how can i help you": [
+    "dataset/keypoints\\how can i help you\\how can i help you (1).npy",
+    "dataset/keypoints\\how can i help you\\how can i help you (2).npy",
+    "dataset/keypoints\\how can i help you\\how can i help you (3).npy",
+    "dataset/keypoints\\how can i help you\\how can i help you (4).npy",
+    "dataset/keypoints\\how can i help you\\how can i help you (5).npy",
+    "dataset/keypoints\\how can i help you\\how can i help you (6).npy",
+    "dataset/keypoints\\how can i help you\\how can i help you (7).npy"
+  ],
+  "how can i trust you": [
+    "dataset/keypoints\\how can i trust you\\how can i trust you (2).npy",
+    "dataset/keypoints\\how can i trust you\\how can i trust you.npy",
+    "dataset/keypoints\\how can i trust you\\trust (2).npy",
+    "dataset/keypoints\\how can i trust you\\trust (3).npy",
+    "dataset/keypoints\\how can i trust you\\trust (4).npy",
+    "dataset/keypoints\\how can i trust you\\trust (5).npy",
+    "dataset/keypoints\\how can i trust you\\trust.npy"
+  ],
+  "how dare you": [
+    "dataset/keypoints\\how dare you\\dare (2).npy",
+    "dataset/keypoints\\how dare you\\dare (3).npy",
+    "dataset/keypoints\\how dare you\\dare (4).npy",
+    "dataset/keypoints\\how dare you\\dare (5).npy",
+    "dataset/keypoints\\how dare you\\dare.npy",
+    "dataset/keypoints\\how dare you\\how dare you (2).npy",
+    "dataset/keypoints\\how dare you\\how dare you.npy"
+  ],
+  "how old are you": [
+    "dataset/keypoints\\how old are you\\how old are you (1).npy",
+    "dataset/keypoints\\how old are you\\how old are you (2).npy",
+    "dataset/keypoints\\how old are you\\how old are you (3).npy",
+    "dataset/keypoints\\how old are you\\how old are you (4).npy",
+    "dataset/keypoints\\how old are you\\how old are you (5).npy",
+    "dataset/keypoints\\how old are you\\how old are you (6).npy",
+    "dataset/keypoints\\how old are you\\how old are you (7).npy"
+  ],
+  "i am (age)": [
+    "dataset/keypoints\\i am (age)\\i am (age) (1).npy",
+    "dataset/keypoints\\i am (age)\\i am (age) (2).npy",
+    "dataset/keypoints\\i am (age)\\i am (age) (3).npy",
+    "dataset/keypoints\\i am (age)\\i am (age) (4).npy",
+    "dataset/keypoints\\i am (age)\\i am (age) (5).npy",
+    "dataset/keypoints\\i am (age)\\i am (age) (6).npy"
+  ],
+  "i am afraid of that": [
+    "dataset/keypoints\\i am afraid of that\\afraid (2).npy",
+    "dataset/keypoints\\i am afraid of that\\afraid (3).npy",
+    "dataset/keypoints\\i am afraid of that\\afraid (4).npy",
+    "dataset/keypoints\\i am afraid of that\\afraid (5).npy",
+    "dataset/keypoints\\i am afraid of that\\afraid.npy",
+    "dataset/keypoints\\i am afraid of that\\i am afraid of that (2).npy",
+    "dataset/keypoints\\i am afraid of that\\i am afraid of that.npy"
+  ],
+  "i am crying": [
+    "dataset/keypoints\\i am crying\\i am crying (2).npy",
+    "dataset/keypoints\\i am crying\\i am crying (3).npy",
+    "dataset/keypoints\\i am crying\\i am crying (4).npy",
+    "dataset/keypoints\\i am crying\\i am crying (5).npy",
+    "dataset/keypoints\\i am crying\\i am crying (6).npy",
+    "dataset/keypoints\\i am crying\\i am crying (7).npy",
+    "dataset/keypoints\\i am crying\\i am crying.npy"
+  ],
+  "i am feeling bored": [
+    "dataset/keypoints\\i am feeling bored\\bored (2).npy",
+    "dataset/keypoints\\i am feeling bored\\bored (3).npy",
+    "dataset/keypoints\\i am feeling bored\\bored (4).npy",
+    "dataset/keypoints\\i am feeling bored\\bored (5).npy",
+    "dataset/keypoints\\i am feeling bored\\bored.npy",
+    "dataset/keypoints\\i am feeling bored\\i am feeling bored (2).npy",
+    "dataset/keypoints\\i am feeling bored\\i am feeling bored.npy"
+  ],
+  "i am feeling cold": [
+    "dataset/keypoints\\i am feeling cold\\cold (2).npy",
+    "dataset/keypoints\\i am feeling cold\\cold (3).npy",
+    "dataset/keypoints\\i am feeling cold\\cold (4).npy",
+    "dataset/keypoints\\i am feeling cold\\cold (5).npy",
+    "dataset/keypoints\\i am feeling cold\\cold.npy",
+    "dataset/keypoints\\i am feeling cold\\i am feeling cold (2).npy",
+    "dataset/keypoints\\i am feeling cold\\i am feeling cold.npy"
+  ],
+  "i am fine. thank you sir": [
+    "dataset/keypoints\\i am fine. thank you sir\\fine thank (2).npy",
+    "dataset/keypoints\\i am fine. thank you sir\\fine thank (3).npy",
+    "dataset/keypoints\\i am fine. thank you sir\\fine thank (4).npy",
+    "dataset/keypoints\\i am fine. thank you sir\\fine thank (5).npy",
+    "dataset/keypoints\\i am fine. thank you sir\\fine thank.npy",
+    "dataset/keypoints\\i am fine. thank you sir\\i am fine. thank you sir (2).npy",
+    "dataset/keypoints\\i am fine. thank you sir\\i am fine. thank you sir.npy"
+  ],
+  "i am hungry": [
+    "dataset/keypoints\\i am hungry\\i am hungry   (1).npy",
+    "dataset/keypoints\\i am hungry\\i am hungry   (2).npy",
+    "dataset/keypoints\\i am hungry\\i am hungry   (3).npy",
+    "dataset/keypoints\\i am hungry\\i am hungry   (4).npy",
+    "dataset/keypoints\\i am hungry\\i am hungry   (5).npy",
+    "dataset/keypoints\\i am hungry\\i am hungry   (6).npy",
+    "dataset/keypoints\\i am hungry\\i am hungry   (7).npy"
+  ],
+  "i am in dilemma what to do": [
+    "dataset/keypoints\\i am in dilemma what to do\\dilemma (2).npy",
+    "dataset/keypoints\\i am in dilemma what to do\\dilemma (3).npy",
+    "dataset/keypoints\\i am in dilemma what to do\\dilemma (4).npy",
+    "dataset/keypoints\\i am in dilemma what to do\\dilemma (5).npy",
+    "dataset/keypoints\\i am in dilemma what to do\\dilemma.npy",
+    "dataset/keypoints\\i am in dilemma what to do\\i am in dilemma what to do (2).npy",
+    "dataset/keypoints\\i am in dilemma what to do\\i am in dilemma what to do.npy"
+  ],
+  "i am not really sure": [
+    "dataset/keypoints\\i am not really sure\\i am not really sure (2).npy",
+    "dataset/keypoints\\i am not really sure\\i am not really sure.npy",
+    "dataset/keypoints\\i am not really sure\\MVI_6546.npy",
+    "dataset/keypoints\\i am not really sure\\really sure (2).npy",
+    "dataset/keypoints\\i am not really sure\\really sure (3).npy",
+    "dataset/keypoints\\i am not really sure\\really sure (4).npy",
+    "dataset/keypoints\\i am not really sure\\really sure.npy"
+  ],
+  "i am really grateful": [
+    "dataset/keypoints\\i am really grateful\\i am really grateful (2).npy",
+    "dataset/keypoints\\i am really grateful\\i am really grateful.npy",
+    "dataset/keypoints\\i am really grateful\\MVI_6104.npy",
+    "dataset/keypoints\\i am really grateful\\MVI_6395.npy",
+    "dataset/keypoints\\i am really grateful\\MVI_6539.npy",
+    "dataset/keypoints\\i am really grateful\\MVI_6721.npy",
+    "dataset/keypoints\\i am really grateful\\MVI_6849.npy"
+  ],
+  "i am sitting in the class": [
+    "dataset/keypoints\\i am sitting in the class\\i am sitting in the class (2).npy",
+    "dataset/keypoints\\i am sitting in the class\\i am sitting in the class.npy",
+    "dataset/keypoints\\i am sitting in the class\\sitting (2).npy",
+    "dataset/keypoints\\i am sitting in the class\\sitting (3).npy",
+    "dataset/keypoints\\i am sitting in the class\\sitting (4).npy",
+    "dataset/keypoints\\i am sitting in the class\\sitting (5).npy",
+    "dataset/keypoints\\i am sitting in the class\\sitting.npy"
+  ],
+  "i am so sorry to hear that": [
+    "dataset/keypoints\\i am so sorry to hear that\\i am so sorry to hear that (2).npy",
+    "dataset/keypoints\\i am so sorry to hear that\\i am so sorry to hear that.npy",
+    "dataset/keypoints\\i am so sorry to hear that\\sorry hear (2).npy",
+    "dataset/keypoints\\i am so sorry to hear that\\sorry hear (3).npy",
+    "dataset/keypoints\\i am so sorry to hear that\\sorry hear (4).npy",
+    "dataset/keypoints\\i am so sorry to hear that\\sorry hear (5).npy",
+    "dataset/keypoints\\i am so sorry to hear that\\sorry hear.npy"
+  ],
+  "i am suffering from fever": [
+    "dataset/keypoints\\i am suffering from fever\\fever (2).npy",
+    "dataset/keypoints\\i am suffering from fever\\fever (3).npy",
+    "dataset/keypoints\\i am suffering from fever\\fever (4).npy",
+    "dataset/keypoints\\i am suffering from fever\\fever (5).npy",
+    "dataset/keypoints\\i am suffering from fever\\fever.npy",
+    "dataset/keypoints\\i am suffering from fever\\i am suffering from fever (2).npy",
+    "dataset/keypoints\\i am suffering from fever\\i am suffering from fever.npy"
+  ],
+  "i am tired": [
+    "dataset/keypoints\\i am tired\\i am tired (2).npy",
+    "dataset/keypoints\\i am tired\\i am tired.npy",
+    "dataset/keypoints\\i am tired\\tired (2).npy",
+    "dataset/keypoints\\i am tired\\tired (3).npy",
+    "dataset/keypoints\\i am tired\\tired (4).npy",
+    "dataset/keypoints\\i am tired\\tired (5).npy",
+    "dataset/keypoints\\i am tired\\tired.npy"
+  ],
+  "i am very happy": [
+    "dataset/keypoints\\i am very happy\\i am very happy (2).npy",
+    "dataset/keypoints\\i am very happy\\i am very happy.npy",
+    "dataset/keypoints\\i am very happy\\very happy (2).npy",
+    "dataset/keypoints\\i am very happy\\very happy (3).npy",
+    "dataset/keypoints\\i am very happy\\very happy (4).npy",
+    "dataset/keypoints\\i am very happy\\very happy.npy"
+  ],
+  "i can not help you there": [
+    "dataset/keypoints\\i can not help you there\\i can not help you there (2).npy",
+    "dataset/keypoints\\i can not help you there\\i can not help you there.npy",
+    "dataset/keypoints\\i can not help you there\\MVI_6109.npy",
+    "dataset/keypoints\\i can not help you there\\MVI_6399.npy",
+    "dataset/keypoints\\i can not help you there\\MVI_6545.npy",
+    "dataset/keypoints\\i can not help you there\\MVI_6725.npy",
+    "dataset/keypoints\\i can not help you there\\MVI_6854.npy"
+  ],
+  "i do not agree": [
+    "dataset/keypoints\\i do not agree\\agree (2).npy",
+    "dataset/keypoints\\i do not agree\\agree (3).npy",
+    "dataset/keypoints\\i do not agree\\agree (4).npy",
+    "dataset/keypoints\\i do not agree\\agree (5).npy",
+    "dataset/keypoints\\i do not agree\\agree.npy",
+    "dataset/keypoints\\i do not agree\\i do not agree (2).npy",
+    "dataset/keypoints\\i do not agree\\i do not agree.npy"
+  ],
+  "i do not like it": [
+    "dataset/keypoints\\i do not like it\\hate (2).npy",
+    "dataset/keypoints\\i do not like it\\hate (3).npy",
+    "dataset/keypoints\\i do not like it\\hate (4).npy",
+    "dataset/keypoints\\i do not like it\\hate it.npy",
+    "dataset/keypoints\\i do not like it\\hate.npy",
+    "dataset/keypoints\\i do not like it\\i do not like it (2).npy",
+    "dataset/keypoints\\i do not like it\\i do not like it.npy"
+  ],
+  "i do not mean it": [
+    "dataset/keypoints\\i do not mean it\\i do not mean it (3).npy",
+    "dataset/keypoints\\i do not mean it\\i do not mean it.npy",
+    "dataset/keypoints\\i do not mean it\\mean (2).npy",
+    "dataset/keypoints\\i do not mean it\\mean (3).npy",
+    "dataset/keypoints\\i do not mean it\\mean (4).npy",
+    "dataset/keypoints\\i do not mean it\\mean (5).npy",
+    "dataset/keypoints\\i do not mean it\\mean.npy"
+  ],
+  "i dont agree": [
+    "dataset/keypoints\\i dont agree\\MVI_6494.npy"
+  ],
+  "i enjoyed a lot": [
+    "dataset/keypoints\\i enjoyed a lot\\enjoy (2).npy",
+    "dataset/keypoints\\i enjoyed a lot\\enjoy.npy",
+    "dataset/keypoints\\i enjoyed a lot\\enjoyed (2).npy",
+    "dataset/keypoints\\i enjoyed a lot\\enjoyed (3).npy",
+    "dataset/keypoints\\i enjoyed a lot\\enjoyed (4).npy",
+    "dataset/keypoints\\i enjoyed a lot\\enjoyed.npy",
+    "dataset/keypoints\\i enjoyed a lot\\i enjoyed a lot (2).npy",
+    "dataset/keypoints\\i enjoyed a lot\\i enjoyed a lot.npy"
+  ],
+  "i got hurt": [
+    "dataset/keypoints\\i got hurt\\got hurt (2).npy",
+    "dataset/keypoints\\i got hurt\\got hurt (3).npy",
+    "dataset/keypoints\\i got hurt\\got hurt (4).npy",
+    "dataset/keypoints\\i got hurt\\got hurt (5).npy",
+    "dataset/keypoints\\i got hurt\\got hurt.npy",
+    "dataset/keypoints\\i got hurt\\i got hurt (2).npy",
+    "dataset/keypoints\\i got hurt\\i got hurt.npy"
+  ],
+  "i like you i love you": [
+    "dataset/keypoints\\i like you i love you\\i love you (2).npy",
+    "dataset/keypoints\\i like you i love you\\i love you.npy",
+    "dataset/keypoints\\i like you i love you\\love.npy",
+    "dataset/keypoints\\i like you i love you\\MVI_6207.npy",
+    "dataset/keypoints\\i like you i love you\\MVI_6505.npy",
+    "dataset/keypoints\\i like you i love you\\MVI_6682.npy",
+    "dataset/keypoints\\i like you i love you\\MVI_6814.npy",
+    "dataset/keypoints\\i like you i love you\\MVI_6956.npy"
+  ],
+  "i need water": [
+    "dataset/keypoints\\i need water\\i need water 1.npy",
+    "dataset/keypoints\\i need water\\i need water 2.npy",
+    "dataset/keypoints\\i need water\\i need water 3.npy",
+    "dataset/keypoints\\i need water\\i need water 4.npy",
+    "dataset/keypoints\\i need water\\i need water 5.npy",
+    "dataset/keypoints\\i need water\\i need water 6.npy",
+    "dataset/keypoints\\i need water\\i need water 7.npy"
+  ],
+  "i promise": [
+    "dataset/keypoints\\i promise\\i promise (2).npy",
+    "dataset/keypoints\\i promise\\i promise.npy",
+    "dataset/keypoints\\i promise\\promise (2).npy",
+    "dataset/keypoints\\i promise\\promise (3).npy",
+    "dataset/keypoints\\i promise\\promise (4).npy",
+    "dataset/keypoints\\i promise\\promise (5).npy",
+    "dataset/keypoints\\i promise\\promise.npy"
+  ],
+  "i really appreciate it": [
+    "dataset/keypoints\\i really appreciate it\\i really appreciate it (1).npy",
+    "dataset/keypoints\\i really appreciate it\\i really appreciate it (2).npy",
+    "dataset/keypoints\\i really appreciate it\\i really appreciate it (3).npy",
+    "dataset/keypoints\\i really appreciate it\\i really appreciate it (4).npy",
+    "dataset/keypoints\\i really appreciate it\\i really appreciate it (5).npy",
+    "dataset/keypoints\\i really appreciate it\\i really appreciate it (6).npy",
+    "dataset/keypoints\\i really appreciate it\\i really appreciate it (7).npy"
+  ],
+  "i somehow got to know about it": [
+    "dataset/keypoints\\i somehow got to know about it\\i somehow got to know about it..npy",
+    "dataset/keypoints\\i somehow got to know about it\\i somehow got to know about it.npy",
+    "dataset/keypoints\\i somehow got to know about it\\somehow (2).npy",
+    "dataset/keypoints\\i somehow got to know about it\\somehow (3).npy",
+    "dataset/keypoints\\i somehow got to know about it\\somehow (4).npy",
+    "dataset/keypoints\\i somehow got to know about it\\somehow (5).npy",
+    "dataset/keypoints\\i somehow got to know about it\\somehow.npy"
+  ],
+  "i was stopped by some one": [
+    "dataset/keypoints\\i was stopped by some one\\i was stopped by someone (2).npy",
+    "dataset/keypoints\\i was stopped by some one\\i was stopped by someone.npy",
+    "dataset/keypoints\\i was stopped by some one\\MVI_6504.npy",
+    "dataset/keypoints\\i was stopped by some one\\MVI_6955.npy",
+    "dataset/keypoints\\i was stopped by some one\\stopped (2).npy",
+    "dataset/keypoints\\i was stopped by some one\\stopped (3).npy",
+    "dataset/keypoints\\i was stopped by some one\\stopped.npy"
+  ],
+  "it does not make any difference to me": [
+    "dataset/keypoints\\it does not make any difference to me\\difference (2).npy",
+    "dataset/keypoints\\it does not make any difference to me\\difference (3).npy",
+    "dataset/keypoints\\it does not make any difference to me\\difference (4).npy",
+    "dataset/keypoints\\it does not make any difference to me\\difference (5).npy",
+    "dataset/keypoints\\it does not make any difference to me\\difference.npy",
+    "dataset/keypoints\\it does not make any difference to me\\it does not make any difference to me (2).npy",
+    "dataset/keypoints\\it does not make any difference to me\\it does not make any difference to me.npy"
+  ],
+  "it was nice chatting with you": [
+    "dataset/keypoints\\it was nice chatting with you\\it was nice chatting with you (2).npy",
+    "dataset/keypoints\\it was nice chatting with you\\it was nice chatting with you.npy",
+    "dataset/keypoints\\it was nice chatting with you\\MVI_6107.npy",
+    "dataset/keypoints\\it was nice chatting with you\\MVI_6398.npy",
+    "dataset/keypoints\\it was nice chatting with you\\MVI_6542.npy",
+    "dataset/keypoints\\it was nice chatting with you\\MVI_6724.npy",
+    "dataset/keypoints\\it was nice chatting with you\\MVI_6853.npy"
+  ],
+  "let him take time": [
+    "dataset/keypoints\\let him take time\\let him take time (2).npy",
+    "dataset/keypoints\\let him take time\\let him take time.npy",
+    "dataset/keypoints\\let him take time\\time (2).npy",
+    "dataset/keypoints\\let him take time\\time (3).npy",
+    "dataset/keypoints\\let him take time\\time (4).npy",
+    "dataset/keypoints\\let him take time\\time (5).npy",
+    "dataset/keypoints\\let him take time\\time.npy"
+  ],
+  "my name is xxxxxxxx": [
+    "dataset/keypoints\\my name is xxxxxxxx\\my name is xxxxxxxx (1).npy",
+    "dataset/keypoints\\my name is xxxxxxxx\\my name is xxxxxxxx (2).npy",
+    "dataset/keypoints\\my name is xxxxxxxx\\my name is xxxxxxxx (3).npy",
+    "dataset/keypoints\\my name is xxxxxxxx\\my name is xxxxxxxx (4).npy",
+    "dataset/keypoints\\my name is xxxxxxxx\\my name is xxxxxxxx (5).npy",
+    "dataset/keypoints\\my name is xxxxxxxx\\my name is xxxxxxxx (6).npy",
+    "dataset/keypoints\\my name is xxxxxxxx\\my name is xxxxxxxx (7).npy"
+  ],
+  "nice to meet you": [
+    "dataset/keypoints\\nice to meet you\\nice to meet you (1).npy",
+    "dataset/keypoints\\nice to meet you\\nice to meet you (3).npy",
+    "dataset/keypoints\\nice to meet you\\nice to meet you (4).npy",
+    "dataset/keypoints\\nice to meet you\\nice to meet you (5).npy",
+    "dataset/keypoints\\nice to meet you\\nice to meet you (6).npy",
+    "dataset/keypoints\\nice to meet you\\nice to meet you (7).npy",
+    "dataset/keypoints\\nice to meet you\\nice to meet you (8).npy"
+  ],
+  "No need to worry dont worry": [
+    "dataset/keypoints\\No need to worry dont worry\\MVI_6496.npy"
+  ],
+  "now onwards he will never hurt you": [
+    "dataset/keypoints\\now onwards he will never hurt you\\never hurt (2).npy",
+    "dataset/keypoints\\now onwards he will never hurt you\\never hurt (3).npy",
+    "dataset/keypoints\\now onwards he will never hurt you\\never hurt (4).npy",
+    "dataset/keypoints\\now onwards he will never hurt you\\never hurt (5).npy",
+    "dataset/keypoints\\now onwards he will never hurt you\\never hurt.npy",
+    "dataset/keypoints\\now onwards he will never hurt you\\now onwards he will never hurt you.npy"
+  ],
+  "pour some more water into the glass": [
+    "dataset/keypoints\\pour some more water into the glass\\pour (2).npy",
+    "dataset/keypoints\\pour some more water into the glass\\pour (3).npy",
+    "dataset/keypoints\\pour some more water into the glass\\pour (4).npy",
+    "dataset/keypoints\\pour some more water into the glass\\pour (5).npy",
+    "dataset/keypoints\\pour some more water into the glass\\pour some more water into the glass (2).npy",
+    "dataset/keypoints\\pour some more water into the glass\\pour some more water into the glass.npy",
+    "dataset/keypoints\\pour some more water into the glass\\pour.npy"
+  ],
+  "prepare the bed": [
+    "dataset/keypoints\\prepare the bed\\bed (2).npy",
+    "dataset/keypoints\\prepare the bed\\bed (3).npy",
+    "dataset/keypoints\\prepare the bed\\bed (4).npy",
+    "dataset/keypoints\\prepare the bed\\bed (5).npy",
+    "dataset/keypoints\\prepare the bed\\bed.npy",
+    "dataset/keypoints\\prepare the bed\\prepare the bed (2).npy",
+    "dataset/keypoints\\prepare the bed\\prepare the bed.npy"
+  ],
+  "serve the food": [
+    "dataset/keypoints\\serve the food\\serve (2).npy",
+    "dataset/keypoints\\serve the food\\serve (3).npy",
+    "dataset/keypoints\\serve the food\\serve (4).npy",
+    "dataset/keypoints\\serve the food\\serve (5).npy",
+    "dataset/keypoints\\serve the food\\serve 1.npy",
+    "dataset/keypoints\\serve the food\\serve food.npy",
+    "dataset/keypoints\\serve the food\\serve the food (2).npy",
+    "dataset/keypoints\\serve the food\\serve the food.npy",
+    "dataset/keypoints\\serve the food\\serve.npy"
+  ],
+  "shall we go outside": [
+    "dataset/keypoints\\shall we go outside\\MVI_6498.npy",
+    "dataset/keypoints\\shall we go outside\\outside (2).npy",
+    "dataset/keypoints\\shall we go outside\\outside (3).npy",
+    "dataset/keypoints\\shall we go outside\\outside (4).npy",
+    "dataset/keypoints\\shall we go outside\\outside.npy",
+    "dataset/keypoints\\shall we go outside\\shall we go outside (2).npy",
+    "dataset/keypoints\\shall we go outside\\shall we go outside.npy"
+  ],
+  "speak softly": [
+    "dataset/keypoints\\speak softly\\softly (2).npy",
+    "dataset/keypoints\\speak softly\\softly (3).npy",
+    "dataset/keypoints\\speak softly\\softly (4).npy",
+    "dataset/keypoints\\speak softly\\softly (5).npy",
+    "dataset/keypoints\\speak softly\\softly 1.npy",
+    "dataset/keypoints\\speak softly\\softly.npy",
+    "dataset/keypoints\\speak softly\\speak softly (2).npy",
+    "dataset/keypoints\\speak softly\\speak softly.npy"
+  ],
+  "take care of yourself": [
+    "dataset/keypoints\\take care of yourself\\Take care (2).npy",
+    "dataset/keypoints\\take care of yourself\\take care (3).npy",
+    "dataset/keypoints\\take care of yourself\\take care (4).npy",
+    "dataset/keypoints\\take care of yourself\\take care (5).npy",
+    "dataset/keypoints\\take care of yourself\\take care of yourself (2).npy",
+    "dataset/keypoints\\take care of yourself\\take care of yourself.npy",
+    "dataset/keypoints\\take care of yourself\\take care.npy"
+  ],
+  "tell me truth": [
+    "dataset/keypoints\\tell me truth\\tell me truth (2).npy",
+    "dataset/keypoints\\tell me truth\\tell me truth.npy",
+    "dataset/keypoints\\tell me truth\\truth (2).npy",
+    "dataset/keypoints\\tell me truth\\truth (3).npy",
+    "dataset/keypoints\\tell me truth\\truth (4).npy",
+    "dataset/keypoints\\tell me truth\\truth.npy"
+  ],
+  "thank you so much": [
+    "dataset/keypoints\\thank you so much\\thank you so much (1).npy",
+    "dataset/keypoints\\thank you so much\\thank you so much (3).npy",
+    "dataset/keypoints\\thank you so much\\thank you so much (4).npy",
+    "dataset/keypoints\\thank you so much\\thank you so much (5).npy",
+    "dataset/keypoints\\thank you so much\\thank you so much (6).npy",
+    "dataset/keypoints\\thank you so much\\thank you so much (7).npy",
+    "dataset/keypoints\\thank you so much\\thank you so much (8).npy"
+  ],
+  "that is so kind of you": [
+    "dataset/keypoints\\that is so kind of you\\MVI_6106.npy",
+    "dataset/keypoints\\that is so kind of you\\MVI_6396.npy",
+    "dataset/keypoints\\that is so kind of you\\MVI_6540.npy",
+    "dataset/keypoints\\that is so kind of you\\MVI_6722.npy",
+    "dataset/keypoints\\that is so kind of you\\MVI_6850.npy",
+    "dataset/keypoints\\that is so kind of you\\that is so kind of you (2).npy",
+    "dataset/keypoints\\that is so kind of you\\that is so kind of you.npy"
+  ],
+  "This place is beautiful": [
+    "dataset/keypoints\\This place is beautiful\\beautiful (2).npy",
+    "dataset/keypoints\\This place is beautiful\\beautiful (3).npy",
+    "dataset/keypoints\\This place is beautiful\\beautiful (4).npy",
+    "dataset/keypoints\\This place is beautiful\\beautiful.npy",
+    "dataset/keypoints\\This place is beautiful\\MVI_6502.npy",
+    "dataset/keypoints\\This place is beautiful\\this place is beautiful (2).npy",
+    "dataset/keypoints\\This place is beautiful\\this place is beautiful.npy"
+  ],
+  "try to understand": [
+    "dataset/keypoints\\try to understand\\try to understand (2).npy",
+    "dataset/keypoints\\try to understand\\try to understand.npy",
+    "dataset/keypoints\\try to understand\\understand (2).npy",
+    "dataset/keypoints\\try to understand\\understand (3).npy",
+    "dataset/keypoints\\try to understand\\understand (4).npy",
+    "dataset/keypoints\\try to understand\\understand (5).npy",
+    "dataset/keypoints\\try to understand\\understand.npy"
+  ],
+  "turn on light turn off light": [
+    "dataset/keypoints\\turn on light turn off light\\turn on (2).npy",
+    "dataset/keypoints\\turn on light turn off light\\turn on (3).npy",
+    "dataset/keypoints\\turn on light turn off light\\turn on (4).npy",
+    "dataset/keypoints\\turn on light turn off light\\turn on (5).npy",
+    "dataset/keypoints\\turn on light turn off light\\turn on light turn off light.npy",
+    "dataset/keypoints\\turn on light turn off light\\turn on lightturn off light.npy",
+    "dataset/keypoints\\turn on light turn off light\\turn on.npy"
+  ],
+  "we are all with you": [
+    "dataset/keypoints\\we are all with you\\all.npy",
+    "dataset/keypoints\\we are all with you\\MVI_6208.npy",
+    "dataset/keypoints\\we are all with you\\MVI_6506.npy",
+    "dataset/keypoints\\we are all with you\\MVI_6684.npy",
+    "dataset/keypoints\\we are all with you\\MVI_6957.npy",
+    "dataset/keypoints\\we are all with you\\we are all with you (2).npy",
+    "dataset/keypoints\\we are all with you\\we are all with you.npy"
+  ],
+  "wear the shirt": [
+    "dataset/keypoints\\wear the shirt\\shirt (2).npy",
+    "dataset/keypoints\\wear the shirt\\shirt (3).npy",
+    "dataset/keypoints\\wear the shirt\\shirt (4).npy",
+    "dataset/keypoints\\wear the shirt\\shirt (5).npy",
+    "dataset/keypoints\\wear the shirt\\shirt.npy",
+    "dataset/keypoints\\wear the shirt\\wear the shirt (2).npy",
+    "dataset/keypoints\\wear the shirt\\wear the shirt.npy"
+  ],
+  "what are you doing": [
+    "dataset/keypoints\\what are you doing\\what are you doing (1).npy",
+    "dataset/keypoints\\what are you doing\\what are you doing (3).npy",
+    "dataset/keypoints\\what are you doing\\what are you doing (4).npy",
+    "dataset/keypoints\\what are you doing\\what are you doing (5).npy",
+    "dataset/keypoints\\what are you doing\\what are you doing (6).npy",
+    "dataset/keypoints\\what are you doing\\what are you doing (7).npy",
+    "dataset/keypoints\\what are you doing\\what are you doing (8).npy"
+  ],
+  "what did you tell him": [
+    "dataset/keypoints\\what did you tell him\\MVI_6497.npy",
+    "dataset/keypoints\\what did you tell him\\tell him (2).npy",
+    "dataset/keypoints\\what did you tell him\\tell him (3).npy",
+    "dataset/keypoints\\what did you tell him\\tell him (4).npy",
+    "dataset/keypoints\\what did you tell him\\tell him.npy",
+    "dataset/keypoints\\what did you tell him\\what did you tell him (2).npy",
+    "dataset/keypoints\\what did you tell him\\what did you tell him.npy"
+  ],
+  "what do you do": [
+    "dataset/keypoints\\what do you do\\what do you do (1).npy",
+    "dataset/keypoints\\what do you do\\what do you do (3).npy",
+    "dataset/keypoints\\what do you do\\what do you do (4).npy",
+    "dataset/keypoints\\what do you do\\what do you do (5).npy",
+    "dataset/keypoints\\what do you do\\what do you do (6).npy",
+    "dataset/keypoints\\what do you do\\what do you do (7).npy"
+  ],
+  "what do you think": [
+    "dataset/keypoints\\what do you think\\what do you think (1).npy",
+    "dataset/keypoints\\what do you think\\what do you think (3).npy",
+    "dataset/keypoints\\what do you think\\what do you think (4).npy",
+    "dataset/keypoints\\what do you think\\what do you think (5).npy",
+    "dataset/keypoints\\what do you think\\what do you think (6).npy",
+    "dataset/keypoints\\what do you think\\what do you think (7).npy",
+    "dataset/keypoints\\what do you think\\what do you think (8).npy"
+  ],
+  "what do you want to become": [
+    "dataset/keypoints\\what do you want to become\\become (2).npy",
+    "dataset/keypoints\\what do you want to become\\become (3).npy",
+    "dataset/keypoints\\what do you want to become\\become (4).npy",
+    "dataset/keypoints\\what do you want to become\\become (5).npy",
+    "dataset/keypoints\\what do you want to become\\become.npy",
+    "dataset/keypoints\\what do you want to become\\what do you want to become (2).npy",
+    "dataset/keypoints\\what do you want to become\\what do you want to become.npy"
+  ],
+  "what happened": [
+    "dataset/keypoints\\what happened\\happen.npy",
+    "dataset/keypoints\\what happened\\happened (2).npy",
+    "dataset/keypoints\\what happened\\happened (3).npy",
+    "dataset/keypoints\\what happened\\happened.npy",
+    "dataset/keypoints\\what happened\\MVI_6495.npy",
+    "dataset/keypoints\\what happened\\what happened.npy"
+  ],
+  "what have you planned for your career": [
+    "dataset/keypoints\\what have you planned for your career\\MVI_6499.npy",
+    "dataset/keypoints\\what have you planned for your career\\what have you planned for your career (2).npy",
+    "dataset/keypoints\\what have you planned for your career\\what have you planned for your career.npy"
+  ],
+  "what is your phone number": [
+    "dataset/keypoints\\what is your phone number\\what is your phone number (1).npy",
+    "dataset/keypoints\\what is your phone number\\what is your phone number (3).npy",
+    "dataset/keypoints\\what is your phone number\\what is your phone number (4).npy",
+    "dataset/keypoints\\what is your phone number\\what is your phone number (5).npy",
+    "dataset/keypoints\\what is your phone number\\what is your phone number (6).npy",
+    "dataset/keypoints\\what is your phone number\\what is your phone number (7).npy",
+    "dataset/keypoints\\what is your phone number\\what is your phone number (8).npy"
+  ],
+  "what you want": [
+    "dataset/keypoints\\what you want\\what you want (1).npy",
+    "dataset/keypoints\\what you want\\what you want (3).npy",
+    "dataset/keypoints\\what you want\\what you want (4).npy",
+    "dataset/keypoints\\what you want\\what you want (5).npy",
+    "dataset/keypoints\\what you want\\what you want (6).npy",
+    "dataset/keypoints\\what you want\\what you want (7).npy",
+    "dataset/keypoints\\what you want\\what you want (8).npy"
+  ],
+  "when will the train leave": [
+    "dataset/keypoints\\when will the train leave\\leave (2).npy",
+    "dataset/keypoints\\when will the train leave\\leave (3).npy",
+    "dataset/keypoints\\when will the train leave\\leave (4).npy",
+    "dataset/keypoints\\when will the train leave\\leave (5).npy",
+    "dataset/keypoints\\when will the train leave\\leave.npy",
+    "dataset/keypoints\\when will the train leave\\when will the train leave (2).npy",
+    "dataset/keypoints\\when will the train leave\\when will the train leave.npy"
+  ],
+  "where are you from": [
+    "dataset/keypoints\\where are you from\\where are you from (1).npy",
+    "dataset/keypoints\\where are you from\\where are you from (3).npy",
+    "dataset/keypoints\\where are you from\\where are you from (4).npy",
+    "dataset/keypoints\\where are you from\\where are you from (5).npy",
+    "dataset/keypoints\\where are you from\\where are you from (6).npy",
+    "dataset/keypoints\\where are you from\\where are you from (7).npy"
+  ],
+  "which collegeschool are you from": [
+    "dataset/keypoints\\which collegeschool are you from\\college school (2).npy",
+    "dataset/keypoints\\which collegeschool are you from\\college school (3).npy",
+    "dataset/keypoints\\which collegeschool are you from\\college school.npy",
+    "dataset/keypoints\\which collegeschool are you from\\school college (2).npy",
+    "dataset/keypoints\\which collegeschool are you from\\school college.npy",
+    "dataset/keypoints\\which collegeschool are you from\\which collegeschool are you from (2).npy",
+    "dataset/keypoints\\which collegeschool are you from\\which collegeschool are you from.npy"
+  ],
+  "who are you": [
+    "dataset/keypoints\\who are you\\who are you (1).npy",
+    "dataset/keypoints\\who are you\\who are you (3).npy",
+    "dataset/keypoints\\who are you\\who are you (4).npy",
+    "dataset/keypoints\\who are you\\who are you (5).npy",
+    "dataset/keypoints\\who are you\\who are you (6).npy",
+    "dataset/keypoints\\who are you\\who are you (7).npy",
+    "dataset/keypoints\\who are you\\who are you (8).npy"
+  ],
+  "why are you angry": [
+    "dataset/keypoints\\why are you angry\\angry (2).npy",
+    "dataset/keypoints\\why are you angry\\angry (3).npy",
+    "dataset/keypoints\\why are you angry\\angry (4).npy",
+    "dataset/keypoints\\why are you angry\\angry (5).npy",
+    "dataset/keypoints\\why are you angry\\angry.npy",
+    "dataset/keypoints\\why are you angry\\why are you angry (2).npy",
+    "dataset/keypoints\\why are you angry\\why are you angry.npy"
+  ],
+  "why are you crying": [
+    "dataset/keypoints\\why are you crying\\crying (2).npy",
+    "dataset/keypoints\\why are you crying\\crying (3).npy",
+    "dataset/keypoints\\why are you crying\\crying (4).npy",
+    "dataset/keypoints\\why are you crying\\crying (5).npy",
+    "dataset/keypoints\\why are you crying\\crying.npy",
+    "dataset/keypoints\\why are you crying\\why are you crying (2).npy",
+    "dataset/keypoints\\why are you crying\\why are you crying.npy"
+  ],
+  "why are you disappointed": [
+    "dataset/keypoints\\why are you disappointed\\disappointed (2).npy",
+    "dataset/keypoints\\why are you disappointed\\disappointed (3).npy",
+    "dataset/keypoints\\why are you disappointed\\disappointed (4).npy",
+    "dataset/keypoints\\why are you disappointed\\disappointed (5).npy",
+    "dataset/keypoints\\why are you disappointed\\disappointed.npy",
+    "dataset/keypoints\\why are you disappointed\\why are you disappointed (2).npy",
+    "dataset/keypoints\\why are you disappointed\\why are you disappointed.npy"
+  ],
+  "you are bad": [
+    "dataset/keypoints\\you are bad\\bad (2).npy",
+    "dataset/keypoints\\you are bad\\bad (3).npy",
+    "dataset/keypoints\\you are bad\\bad (4).npy",
+    "dataset/keypoints\\you are bad\\bad (5).npy",
+    "dataset/keypoints\\you are bad\\bad 1.npy",
+    "dataset/keypoints\\you are bad\\bad.npy",
+    "dataset/keypoints\\you are bad\\you are bad (2).npy",
+    "dataset/keypoints\\you are bad\\you are bad.npy"
+  ],
+  "you are good": [
+    "dataset/keypoints\\you are good\\good (2).npy",
+    "dataset/keypoints\\you are good\\good (3).npy",
+    "dataset/keypoints\\you are good\\good (4).npy",
+    "dataset/keypoints\\you are good\\good (5).npy",
+    "dataset/keypoints\\you are good\\good.npy",
+    "dataset/keypoints\\you are good\\you are good (2).npy",
+    "dataset/keypoints\\you are good\\you are good.npy"
+  ],
+  "you are welcome": [
+    "dataset/keypoints\\you are welcome\\welcome (2).npy",
+    "dataset/keypoints\\you are welcome\\welcome (3).npy",
+    "dataset/keypoints\\you are welcome\\welcome (4).npy",
+    "dataset/keypoints\\you are welcome\\welcome (5).npy",
+    "dataset/keypoints\\you are welcome\\welcome.npy",
+    "dataset/keypoints\\you are welcome\\you are welcome (2).npy",
+    "dataset/keypoints\\you are welcome\\you are welcome.npy"
+  ],
+  "you can do it": [
+    "dataset/keypoints\\you can do it\\can do (2).npy",
+    "dataset/keypoints\\you can do it\\can do (3).npy",
+    "dataset/keypoints\\you can do it\\can do (4).npy",
+    "dataset/keypoints\\you can do it\\can do (5).npy",
+    "dataset/keypoints\\you can do it\\can do.npy",
+    "dataset/keypoints\\you can do it\\you can do it (2).npy",
+    "dataset/keypoints\\you can do it\\you can do it.npy"
+  ],
+  "you do anything, i do not care": [
+    "dataset/keypoints\\you do anything, i do not care\\care.npy",
+    "dataset/keypoints\\you do anything, i do not care\\donotcare.npy",
+    "dataset/keypoints\\you do anything, i do not care\\dont care (2).npy",
+    "dataset/keypoints\\you do anything, i do not care\\dont care.npy",
+    "dataset/keypoints\\you do anything, i do not care\\you do anything, i do not care (2).npy",
+    "dataset/keypoints\\you do anything, i do not care\\you do anything, i do not care.npy"
+  ],
+  "you need a medicine, take this one": [
+    "dataset/keypoints\\you need a medicine, take this one\\medicine (2).npy",
+    "dataset/keypoints\\you need a medicine, take this one\\medicine (3).npy",
+    "dataset/keypoints\\you need a medicine, take this one\\medicine (4).npy",
+    "dataset/keypoints\\you need a medicine, take this one\\medicine (5).npy",
+    "dataset/keypoints\\you need a medicine, take this one\\medicine.npy",
+    "dataset/keypoints\\you need a medicine, take this one\\you need a medicine, take this one..npy",
+    "dataset/keypoints\\you need a medicine, take this one\\you need a medicine, take this one.npy"
+  ]
+}
